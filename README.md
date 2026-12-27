@@ -53,17 +53,18 @@ Adafruit: Adafruit_GFX and Adafruit_ILI9341 libraries (plus others in your libra
 cocus: esp32-ili9341-doom-lvgl, planned Doom base
 Wokwi: simulator
 ## Bill of materials
-Part,Qty,Unit price (INR),Total (INR),Link,Comments
-ESP32-S3 dev board N16R8,1,849,849,https://robu.in/product/esp32-s3-devkit-esp32-s3-wroom-1-n16r8/,Has 8 MB PSRAM
-2.8 inch SPI TFT display 320x240,1,629,629,https://robu.in/product/2-8-inch-spi-screen-module-tft-interface-240-x-320-without-touch/,SPI version
-Tactile push buttons 12 mm (pack of 10),10,6.9,69,https://robu.in/product/12x12x7-3mm-tactile-push-button-switch-10pcs/,8 needed
-Perfboard 7x9 cm single sided,2,42,84,https://robu.in/product/7-x-9-cm-universal-pcb-prototype-board-single-sided-2-54mm-hole-pitch/,Needs soldering
-Male to female jumper wires,1,48,48,https://robu.in/product/male-to-female-jumper-wires-40pcs-20cm/,For testing
-Male and female header pins,1,32,32,https://welinkly.com/fjvqnq8k,Makes board removable
-USB cable for board,1,0,0,,Already owned
-Project box / case,1,250,250,,Locally sourced or 3D printed
-Round button caps,10,2.9,29,https://robu.in/product/round-cap-for-momentary-tactile-push-button-switch-12x12x7-3mm-yellow-pack-of-10/,For 12 mm buttons
-Speaker and amp board,1,0,0,,Already owned
-Power bank,1,0,0,,Already owned
-Shipping,1,100,100,,Estimate
-TOTAL,,,2090,,
+| Part | Qty | Unit ₹ | Total ₹ | Link |
+|---|---|---|---|---|
+| ESP32-S3 N16R8 dev board | 1 | 849 | 849 | [Robu](https://robu.in/product/esp32-s3-devkit-esp32-s3-wroom-1-n16r8/) |
+| 2.8" SPI TFT display | 1 | 629 | 629 | [Robu](https://robu.in/product/2-8-inch-spi-screen-module-tft-interface-240-x-320-without-touch/) |
+| Tactile push buttons (pack of 10) | 10 | 6.9 | 69 | [Robu](https://robu.in/product/12x12x7-3mm-tactile-push-button-switch-10pcs/) |
+| Perfboard 7x9 cm, single sided | 2 | 42 | 84 | [Robu](https://robu.in/product/7-x-9-cm-universal-pcb-prototype-board-single-sided-2-54mm-hole-pitch/) |
+| Male to female jumper wires | 1 | 48 | 48 | [Robu](https://robu.in/product/male-to-female-jumper-wires-40pcs-20cm/) |
+| Male and female header pins | 1 | 32 | 32 | [Link](https://welinkly.com/fjvqnq8k) |
+| Round button caps (pack of 10) | 10 | 2.9 | 29 | [Robu](https://robu.in/product/round-cap-for-momentary-tactile-push-button-switch-12x12x7-3mm-yellow-pack-of-10/) |
+| Project box / case | 1 | 250 | 250 | Local or 3D printed |
+| USB cable | 1 | 0 | 0 | Already owned |
+| Speaker and amp board | 1 | 0 | 0 | Already owned |
+| Power bank | 1 | 0 | 0 | Already owned |
+| Shipping | 1 | 100 | 100 | Estimate |
+| **Total** | | | **2090** | |
